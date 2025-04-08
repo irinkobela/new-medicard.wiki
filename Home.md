@@ -1,28 +1,33 @@
-# Welcome to the MEDICARD-HMS Wiki!
+# 👩‍⚕️ Welcome to the MEDICARD-HMS Wiki!
 
-This Wiki contains supplementary documentation for the **MEDICARD-HMS** project.
+This Wiki provides supplementary documentation for **MEDICARD-HMS** — a modern, doctor-centered Hospital Management System (HMS) built to streamline clinical workflows, enhance patient safety, and support healthcare professionals in high-demand environments like Cardiology, ICU, Cath Lab, and Surgery.
 
-MEDICARD-HMS aims to be a modern, doctor-centered Hospital Management System (HMS) designed from the ground up to streamline clinical workflows, enhance patient safety, and improve the efficiency of healthcare professionals in demanding environments like Cardiology, ICU, Cath Lab, and Surgery.
-
-**Main Code Repository:** [irinkobela/MEDICARD-HMS](https://github.com/irinkobela/MEDICARD-HMS)
+> 🔗 **Main Code Repository:** [irinkobela/MEDICARD-HMS](https://github.com/irinkobela/MEDICARD-HMS)
 
 ---
 
-## Wiki Contents
+## 📚 Wiki Contents
 
 Use the pages below (or the sidebar) to navigate the documentation:
 
-* **[[Project Vision and Goals]]**
-    * *Describes the core problems MEDICARD-HMS aims to solve and the guiding principles.*
-* **[[Architecture Overview]]**
-    * *High-level view of the system components (Backend API, Database, Frontend) and the chosen technology stack (Python/Flask, PostgreSQL, React, etc.).*
-* **[[Development Setup Guide]]**
-    * *Detailed, step-by-step instructions on how to set up a local development environment to run and contribute to the project (expanding on the README).*
-* **[[Database Schema]]**
-    * *Details about the database models (User, Patient, etc.), their fields, and relationships.*
-* **[[API Endpoints]]**
-    * *(Planned) Documentation for the backend RESTful API routes, request/response formats.*
-* **[[Contribution Guidelines]]**
-    * *More detailed guidelines for contributors regarding code style, branching, testing, and pull requests.*
+* **[[Project Vision and Goals]]**  
+   _Describes the core problems MEDICARD-HMS aims to solve and the guiding principles behind its design._
 
-*(This Wiki is currently under development alongside the main project.)*
+* **[[Architecture Overview]]**  
+   _High-level overview of system components (Backend API, Database, Frontend) and the chosen technology stack (Python/Flask, PostgreSQL, React)._
+
+* **[[Development Setup Guide]]**  
+   _Step-by-step instructions to set up your local development environment — expanding on what's provided in the README._
+
+* **[[Database Schema]]**  
+   _Details about the core database models (User, Patient, etc.), including fields, relationships, and rationale._
+
+* **[[API Endpoints]]**  
+   _(Planned)_ Documentation for RESTful API routes: authentication, CRUD operations, expected responses, and error handling.
+
+* **[[Contribution Guidelines]]**  
+   _Guidelines for contributing: code standards, branching strategy, testing, and submitting pull requests._
+
+---
+
+⚠️ *This Wiki is a work in progress and will be updated as the project evolves. Contributions are welcome!*
